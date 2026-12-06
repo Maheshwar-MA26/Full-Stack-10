@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: lightyellow;
+        }
+
+        .course {
+            background-color: lightblue;
+            padding: 15px;
+            margin: 15px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        div {
+            ol {
+                text-align: left;
+                display: inline-block;
+                margin-top: 20px;
+                li {
+                    margin-top: 5px;
+                    margin-bottom: 10px;
+                }
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Explore RICR Courses</h1>
+
+    <h2 style="background-color: lightcoral;" id="course1" class="course" onmouseover="changeText()"
+        onmouseout="restoreText()">
+        Java Programming
+    </h2>
+
+    <h2 class="course">
+        Python Programming
+    </h2>
+
+    <h2 style="background-color: lightgreen;" class="course" ondblclick="showMessage()" oncontextmenu="whatDo()">
+        Web Development
+    </h2>
+
+
+    <div>
+        <ol type="i"><b>Explanation of Mouse Events</b>
+            <li><b>onmouseover:</b> This event occurs when the mouse pointer moves over an element.</li>
+            <li><b>onmouseout:</b> This event occurs when the mouse pointer moves away from an element.</li>
+            <li><b>ondblclick:</b> This event occurs when the user double-clicks an element.</li>
+        </ol>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

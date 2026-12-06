@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RICR Student Interaction Panel</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px 0;
+            font-size: 16px;
+            border: none;
+            background-color: #8fbeed;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>RICR Student Interaction Panel</h1>
+
+    <h4> Today class is based on click on HTML event </h4>
+
+    <button onclick="showWelcome()">
+        Show Welcome Message
+    </button>
+
+    <button onclick="showReminder()">
+        Show Course Reminder
+    </button>
+
+    <h3>Description:</h3>
+    <p>
+        The onclick event occurs when the user <b>clicks on an HTML element.</b>
+        <br>
+        The onclick event occurs when a user clicks a button.
+        It calls the associated JavaScript function.
+        The function executes its code and displays an alert message.
+    </p>
+    <table>
+        <tr>
+            <th>Event</th>
+            <th>Occurs When</th>
+        </tr>
+        <tr>
+            <td>onclick</td>
+            <td>The user clicks on an element</td>
+        </tr>
+        <tr>
+            <td>oncontextmenu</td>
+            <td>The user right-clicks on an element</td>
+        </tr>
+        <tr>
+            <td>ondblclick</td>
+            <td>The user double-clicks on an element</td>
+        </tr>
+        <tr>
+            <td>onmousedown</td>
+            <td>A mouse button is pressed over an element</td>
+        </tr>
+        <tr>
+            <td>onmouseenter</td>
+            <td>The pointer is moved onto an element</td>
+        </tr>
+        <tr>
+            <td>onmouseleave</td>
+            <td>The pointer is moved out of an element</td>
+        </tr>
+        <tr>
+            <td>onmousemove</td>
+            <td>The pointer is moving over an element</td>
+        </tr>
+        <tr>
+            <td>onmouseout</td>
+            <td>The mouse pointer moves out of an element</td>
+        </tr>
+        <tr>
+            <td>onmouseover</td>
+            <td>The mouse pointer is moved over an element</td>
+        </tr>
+        <tr>
+            <td>onmouseup</td>
+            <td>The mouse button is released over an element</td>
+        </tr>
+
+    </table>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
