@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RICR Course Portal</title>
+</head>
+
+<body>
+
+    <h1>RICR Course Portal</h1>
+
+    <p>Click inside the text box and press or release any key.</p>
+
+    <input type="text" id="courseInput" placeholder="Type something here">
+
+    <h3>Keyboard Status:</h3>
+
+    <p id="keydownStatus">No key has been pressed yet.</p>
+
+    <p id="keyupStatus">No key has been released yet.</p>
+
+    <h3>Explanation:</h3>
+
+    <p>
+        Keyboard events allow JavaScript to respond to user
+        keyboard interactions.
+        The keydown event occurs when a key is pressed,
+        whereas the keyup event occurs when a key is released.
+    </p>
+
+    <p>
+        Note: The keypress event is an older and deprecated
+        keyboard event. It should generally not be used in
+        new JavaScript code. Use keydown and keyup instead.
+    </p>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
