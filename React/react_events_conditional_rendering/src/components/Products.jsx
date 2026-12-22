@@ -1,4 +1,4 @@
-const Product = (props) => {
+const Products = (props) => {
   function Addtocard() {
     props.selectproduct(props.pdtName);
   }
@@ -19,4 +19,4 @@ const Product = (props) => {
   );
 };
 
-export default Product;
+export default Products;
