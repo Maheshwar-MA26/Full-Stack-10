@@ -4,23 +4,24 @@ import Home from "./pages/Home";
 import Products from "./pages/Products";
 import AddProduct from "./pages/AddProduct";
 import Footer from "./components/Footer";
+import ProductDetails from "./components/products/ProductDetails";
+
 
 const App = () => {
   return (
     <>
-      <BrowserRouter>
-        <Header />
-
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/products" element={<Products />} />
-          <Route path="/add-product" element={<AddProduct />} />
-        </Routes>
-
-        <Footer/>
-      </BrowserRouter>
+    <BrowserRouter>
+    <Header />
+      <Routes>
+        <Route path="/" element={<Home />}/>
+        <Route path="/Products" element={<Products />}/>
+        <Route path="/AddProduct" element={<AddProduct />}/>
+        <Route path="/productDetails/:id" element={<ProductDetails />} />
+      </Routes>
+      <Footer />
+    </BrowserRouter>
     </>
-  );
-};
+  )
+}
 
 export default App;
